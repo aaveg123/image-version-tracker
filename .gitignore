@@ -1,10 +1,50 @@
+# Maven build files
 target/
+*.class
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE configuration
 .idea/
 .vscode/
 *.iml
-.DS_Store
-.env
-*.log
+.classpath
+.project
+.settings/
 
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Python
 __pycache__/
 *.pyc
+.venv/
+
+# Database backups
+*.dump
+*.backup
+
+# Archives
+*.zip
+
+# Local configuration
+application-local.properties
+application-local.yml
+
+# Private keys
+*.pem
+*.key
+
+# Personal preparation and testing files
+docs/INTERVIEW_GUIDE.md
+docs/VALIDATION_LOG.txt
