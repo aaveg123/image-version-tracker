@@ -1,0 +1,22 @@
+name: image-tracker-fresh
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: image_tracker
+      POSTGRES_USER: image_user
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-password}
+    ports:
+      - target: 5432
+        host_ip: 127.0.0.1
+        published: "${DB_PORT_RANGE:-55432-55532}"
+        protocol: tcp
+    volumes:
+      - tracker_fresh_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U image_user -d image_tracker"]
+      interval: 3s
+      timeout: 5s
+      retries: 30
+volumes:
+  tracker_fresh_data:

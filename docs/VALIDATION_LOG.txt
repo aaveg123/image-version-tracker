@@ -1,0 +1,10 @@
+PASS: 35 production image-reference assertions
+PASS: 12 startup-script scenarios with mocked Docker/Maven commands
+PASS: Java 21 syntax parse of 26 Java files (not full dependency compilation)
+PASS: Bash syntax
+PASS: Python syntax
+PASS: Maven XML syntax
+PASS: YAML syntax (not Compose runtime validation)
+PASS: V1–V3 migration bytes preserved
+JUnit @Test annotations: 15
+BLOCKED: Maven/Docker/PostgreSQL runtime checks; missing executables and Maven Central DNS resolution failure.
